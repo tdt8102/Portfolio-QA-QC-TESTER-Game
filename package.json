@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-qa-qc-tester",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node local-server.js",
+    "start": "node local-server.js"
+  }
+}
